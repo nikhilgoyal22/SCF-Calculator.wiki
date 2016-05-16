@@ -3,6 +3,7 @@
 * **Practice and ownership to make the code better are primary things.**
 
 ### Guidlines
+1. DRY - Don't Repeat Yourself. As soon as, the code starts repeating second time, abstract it out in a method and use the method
 1.  Use local variable to hold the value of Jquery selector and use it if needed multiple times.
 
         //bad
