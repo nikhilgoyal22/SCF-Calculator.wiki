@@ -34,7 +34,7 @@
    * `if string` is sufficient. No need for `if string != ''`
    * `if array.length` is sufficient. No need for `if array.length == 0`
 
-8. Do not use unnecessary intermediate variables
+8. Do not use unnecessary intermediate variables which are not used in a function.
    * In javascript
 
             //unnecessary usage of variable value
@@ -51,3 +51,14 @@
             end
 
 9. In ruby, prefer using `each, map, select, each_with_index` instead of `for` (preference to `map/select/reduce ` etc. if the work can be done by them)
+
+10. Discourage the usage of `eval`. Instead use `send` wherever necessary.
+
+11. If you are looking for nil and there is any possibility of false turning up, then look for nil explicitly. (by `.nil?` Or `== nil`)
+
+12. use `unless` and `until` in place of `if not` and `while not` respectively.
+
+13. use modifier form if single statement (ternary operator or single statement if or unless etc.)
+
+14. While using methods like which return `true/false` like `present?`, `empty?` in conditional statements, omit usage of `== true`. `if arr.present?` is sufficient.
+
