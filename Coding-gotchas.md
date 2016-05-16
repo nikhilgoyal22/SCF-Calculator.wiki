@@ -1,6 +1,6 @@
 ### Very important
-**1. Look for areas in a code block if it can be written compactly once you have finished coding the logic.**
-**2. Practice and ownership to make the code better are primary things.**
+* **Look for areas in a code block if it can be written compactly once you have finished coding the logic.**
+* **Practice and ownership to make the code better are primary things.**
 
 ### Guidlines
 1.  Use local variable to hold the value of Jquery selector and use it if needed multiple times.
