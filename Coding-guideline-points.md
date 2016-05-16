@@ -4,7 +4,7 @@
 
 ### Guidlines
 1. DRY - Don't Repeat Yourself. As soon as, the code starts repeating second time, abstract it out in a method and use the method
-2.  Use local variable to hold the value of Jquery selector and use it if needed multiple times.
+2. Use local variable to hold the value of Jquery selector and use it if needed multiple times.
 
         //bad
         jQuery(‘#id’).css('..', ..)
@@ -66,7 +66,11 @@
 
 14. While using methods like which return `true/false` like `present?`, `empty?` in conditional statements, omit usage of `== true`. `if arr.present?` is sufficient.
 
-15. Some useful references/links for more information
+15. Use constants for static data in a class in ruby
+
+16. Take care of scope of variables and avoid using global variables
+
+17. Some useful references/links for more information
    * [Ruby Style Guide](https://github.com/bbatsov/ruby-style-guide)
    * [Airbnb JavaScript Style Guide](https://github.com/airbnb/javascript)
    * [JavaScript Style Guide](https://contribute.jquery.org/style-guide/js/)
