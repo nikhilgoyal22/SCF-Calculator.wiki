@@ -28,7 +28,7 @@
           end
         end
 
-4. Limit the usage of instance variables (specially for rails, usage only for views/partials)
+4. Limit the usage of instance variables (specially for rails, usage mainly for views/partials which is in controller)
 
 5. Use consistent spacing (between operators, comma etc.)
 
